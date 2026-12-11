@@ -26,7 +26,8 @@
     {
       "id": 5,
       "title": "Картинка дня",
-      "content": "![Картинка дня](https://raw.githubusercontent.com/fantazyor2-commits/zhivut-zhe-lyudi/main/images/kartinka-dnya-2026-12-10.svg)"
+      "content": "",
+      "image_url": "https://raw.githubusercontent.com/fantazyor2-commits/zhivut-zhe-lyudi/main/images/kartinka-dnya-2026-12-10.svg"
     },
     {
       "id": 6,
